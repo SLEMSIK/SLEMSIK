@@ -1,5 +1,3 @@
-![image](http://dgdesign.ru/uploads/posts/2017-01/1485362683_kartinka-dlya-shapki-sayta-informatika-1853831.jpg)
-
 <h2>Hey there! I'm Vyacheslav</h2>
 
 ### 👨🏻‍💻 &nbsp;About Me
